@@ -1,0 +1,550 @@
+* { 
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f8f6ed;
+      color: #570219;
+      scroll-behavior: smooth;
+    }
+
+    /* Header/Navbar */
+    header {
+      position: fixed;
+      top: 0; left: 0; width: 100%;
+      z-index: 1000;
+      background: #570219;
+      padding: 20px 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      font-size: 28px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    nav ul { 
+      display: flex;
+      list-style: none;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #420d09;
+    }
+
+    .cart-icon {
+      position: relative;
+      display: inline-block;
+      cursor: pointer;
+    }
+
+    .cart-icon i {
+      font-size: 25px;
+      color: #fff;
+    }
+
+    .cart-icon span {
+      position: absolute;
+      top: -8px; 
+      right: -6px;
+      background: #420d09; 
+      color: white;
+      border-radius: 50%;
+      padding: 2px 6px;
+      font-size: 12px;
+      font-weight: bold;
+      line-height: 1;
+    }
+
+    /* Hero */
+    .hero { 
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 40px 80px;
+      margin-top: 100px;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text span {
+      color: #210706;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      margin: 10px 0;
+    }
+
+    .hero-text p {
+      color: #210706;
+      margin-bottom: 20px;
+    }
+
+    .hero-text button {
+      padding: 12px 24px;
+      border: 2px ;
+      background: none;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .hero-text button:hover {
+      background: #210706;
+      color: #fff; }
+    .hero img {
+      max-width: 400px;
+      width: 100%;
+    }
+
+    h1 {
+      padding: 40px 20px 20px;
+      text-align: center;
+    }
+
+    /* Produk Section */
+    .produk-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 40px 20px;
+    }
+
+    .produk {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      width: 250px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: 0.3s ease;
+      cursor: pointer;
+    }
+
+    .produk:hover {
+      transform: scale(1.03);
+      color: #fff;
+      background-color: #420d09;
+    }
+
+    .produk img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .produk h3 {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+    .produk p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .harga {
+      font-weight: bold;
+      color: #e91e63;
+      margin: 10px 0;
+    }
+
+    /* About */
+    .about-container {
+      max-width: 900px; 
+      margin: 0 auto 60px;
+      padding: 30px;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    /* Kontak */
+    .kontak-container {
+      max-width: 600px;
+      margin: 0 auto 60px;
+      padding: 30px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .form-kontak { display: flex; flex-direction: column; gap: 15px; }
+    .form-kontak input, .form-kontak textarea {
+      padding: 10px; border: 1px solid #ccc; border-radius: 5px;
+    }
+    .form-kontak button {
+      background: #570219; color: white; padding: 10px; border: none;
+      border-radius: 5px; cursor: pointer;
+    }
+    .form-kontak button:hover { background: #420d09; color: #565f6b; }
+
+    /* Footer */
+    footer { background: #570219; text-align: center; padding: 30px;
+      color: #fff; text-decoration: none; font-weight: 500;}
+    footer a:hover { color: #fff; text-decoration: underline; }
+
+    /* Cart Badge */
+    .cart-badge {
+      position: absolute; top: -8px; right: -8px;
+      background: #570219; color: #fff; font-size: 12px; font-weight: 600;
+      border-radius: 50%; width: 20px; height: 20px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    @keyframes pulse { 0%{transform:scale(1);}50%{transform:scale(1.3);}100%{transform:scale(1);} }
+    .cart-badge.animate { animation: pulse 0.4s ease; }
+
+    /* Modal Produk */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 2000;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      justify-content: center; align-items: center;
+      padding: 20px;
+    }
+
+    .modal-content {
+      background: #fff;
+      border-radius: 15px;
+      max-width: 800px;
+      width: 100%;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+      position: relative;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .modal-body {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .modal-left {
+      flex: 1 1 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-left img {
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .modal-right {
+      flex: 1 1 350px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .modal-right h3 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #570219;
+    }
+
+    .modal-right p {
+      font-size: 15px;
+      color: #444;
+      margin-bottom: 15px;
+      line-height: 1.5;
+    }
+
+    .modal-right .harga {
+      font-size: 20px;
+      font-weight: bold;
+      color: #e91e63;
+      margin-bottom: 20px;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-beli, .btn-beli-now {
+      flex: 1;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: 0.3s;
+    }
+
+    /* Tambah ke Keranjang */
+    .btn-beli {
+      background: #570219;
+      color: white;
+      border: none;
+    }
+    .btn-beli:hover { background: #420d09; color: #565f6b;}
+
+    /* Beli Sekarang */
+    .btn-beli-now {
+      background: #e91e63;
+      color: white;
+    }
+    .btn-beli-now:hover { background: #b8144c; }
+
+    .close-btn {
+      position: absolute;
+      top: 12px; right: 16px;
+      font-size: 24px;
+      color: #666;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .close-btn:hover { color: #565f6b; }
+
+    @keyframes fadeIn {
+      from {transform: scale(0.8); opacity: 0;}
+      to {transform: scale(1); opacity: 1;}
+    }
+
+    ---------------------------------------------
+footer
+--------------------------------------------- 
+*/
+
+footer {
+  margin-top: 10px;
+  padding: 50px 0px;
+  background-color: #8BA870;
+}
+
+footer .middle-text-content p {
+  margin-top: 5px;
+  color: #fff;
+  font-size: 14px;
+  text-align: middle;
+}
+
+footer .middle-text-content p {
+  color: #fff;
+  font-size: 14px;
+  margin-right: 15px;
+  text-transform: uppercase;
+}
+
+
+footer .middle-text-content {
+  text-align: left;
+  margin-top: 10px;
+}
+
+footer .logo {
+  text-align: center;
+}
+
+footer .right-text-content ul li {
+  display: inline-block;
+  margin-left: 15px;
+}
+footer .right-text-content ul li:first-child {
+  margin-left: 0px;
+}
+
+
+footer .right-text-content ul li a {
+  width: 44px;
+  height: 44px;
+  display: inline-block;
+  text-align: center;
+  line-height: 44px;
+  font-size: 20px;
+  background-color: #fff;
+  border-radius: 50%;
+  color: #000;
+  -webkit-transition: all 0.5s ease 0s;
+  -moz-transition: all 0.5s ease 0s;
+  -o-transition: all 0.5s ease 0s;
+  transition: all 0.5s ease 0s;
+}
+
+footer .right-text-content ul li a:hover {
+  color: #fff;
+}
+
+footer .right-text-content ul.social-icons li a:hover {
+  background-color: #570219;
+}
+/* Tombol hamburger default: hidden di desktop */
+.menu-toggle {
+  font-size: 24px;
+  color: #fff;
+  cursor: pointer;
+  display: none;
+  margin-right: 10px;
+}
+
+
+/* Mobile Friendly (<576px) */
+@media screen and (max-width: 576px) {
+  body {
+    overflow-x: hidden; /* cegah scroll horizontal */
+  }
+
+  header {
+    padding: 12px 15px;
+    flex-wrap: nowrap;
+  }
+
+  /* Tombol Hamburger */
+  .menu-toggle {
+    font-size: 24px;
+    color: #fff;
+    cursor: pointer;
+    display: block;
+  }
+
+  /* Navigasi default hidden di mobile */
+  nav {
+    display: none;
+    position: absolute;
+    top: 60px; left: 0;
+    width: 100%;
+    background: #420d09;
+    border-top: 1px solid #333;
+    z-index: 999;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0;
+    padding: 10px 0;
+  }
+
+  nav ul li {
+    text-align: center;
+    padding: 12px 0;
+  }
+
+  nav ul li a {
+    font-size: 16px;
+    display: block;
+    width: 100%;
+  }
+
+  /* Saat aktif */
+  nav.active {
+    display: block;
+  }
+
+  /* Hero Section */
+  .hero {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    margin-top: 80px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-text h1 {
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  .hero img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 15px;
+  }
+
+ .produk-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 kolom */
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .produk {
+    width: 100%;
+    max-width: 100%; /* biar fleksibel dalam grid */
+  }
+
+ .modal-content {
+    width: 60%;        /* lebih kecil: hanya 60% dari layar */
+    margin: 30% auto;  /* agak turun ke bawah */
+    padding: 10px;
+    border-radius: 6px;
+  }
+
+  .modal-content img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .modal-content h2 {
+    font-size: 14px;   /* judul kecil */
+    margin-bottom: 6px;
+  }
+
+  .modal-content p {
+    font-size: 12px;   /* teks lebih kecil */
+    line-height: 1.3;
+  }
+
+  .modal-content button {
+    width: 100%;
+    padding: 6px;
+    font-size: 12px;   /* tombol kecil */
+  }
+
+  .modal .close {
+    font-size: 18px;   /* tombol close lebih kecil */
+  }
+
+  /* Section About & Kontak */
+  .about-container,
+  .kontak-container {
+    margin: 15px;
+    padding: 20px;
+  }
+
+  /* Footer */
+  footer {
+    padding: 20px 10px;
+  }
+
+  footer .logo img {
+    max-width: 120px;
+  }
+}
+

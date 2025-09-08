@@ -1,0 +1,213 @@
+body {
+      font-family: "Poppins", sans-serif;
+      background: #f8f6ed;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #570219;
+    }
+
+    .cart-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+
+    th, td {
+      padding: 15px;
+      text-align: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    th {
+      background: #570219;
+      color: #fff;
+    }
+
+    td img {
+       width: 60px;
+       height: 60px;
+       object-fit: cover;
+       border-radius: 8px;
+    }
+
+    .qty-control {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .qty-btn {
+      background: #570219;
+      color: #fff;
+      border: none;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .qty-btn:hover {
+      background: #420d09;
+      color: #565f6b;
+    }
+
+    .btn {
+      padding: 8px 14px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .btn-hapus {
+      background: #e91e63;
+      color: #fff;
+    }
+
+    .btn-hapus:hover {
+      background: #420d09;
+      color: #565f6b;
+    }
+
+    .cart-summary {
+      text-align: right;
+      font-size: 18px;
+      font-weight: 600;
+      color: #570219;
+      margin-bottom: 20px;
+    }
+
+    .cart-actions {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-clear {
+      background: #bbb;
+      color: #fff;
+    }
+
+    .btn-clear:hover {
+      background: #888;
+    }
+
+    .btn-checkout {
+      background: #570219;
+      color: #fff;
+      font-size: 16px;
+      padding: 12px 24px;
+    }
+
+    .btn-checkout:hover {
+      background: #420d09;
+      color: #565f6b;
+    }
+
+    @media(max-width: 600px){
+      th, td {
+        padding: 10px;
+        font-size: 13px;
+      }
+      .cart-summary {
+        font-size: 16px;
+      }
+    }
+
+    
+.catatan-wrapper {
+  margin: 20px 0;
+  text-align: left;
+}
+
+.catatan-wrapper label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #570219;
+}
+
+.catatan-wrapper textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  resize: vertical;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+}
+
+/* Mobile Friendly (<576px) */
+@media screen and (max-width: 576px) {
+  body {
+    overflow-x: hidden;
+    padding: 10px;
+  }
+
+  .cart-container {
+    padding: 10px;
+    overflow-x: hidden; /* cegah scroll samping */
+  }
+
+  table, thead, tbody, th, td, tr {
+    display: block;
+    width: 100%;
+  }
+
+  thead {
+    display: none; /* sembunyikan header tabel */
+  }
+
+  tbody tr {
+    background: #fff;
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  }
+
+  td {
+    text-align: left;
+    padding: 6px 0;
+    border: none;
+    font-size: 14px;
+  }
+
+  td img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+  }
+
+  td:nth-of-type(1)::before { content: "Gambar: "; font-weight: 600; }
+  td:nth-of-type(2)::before { content: "Produk: "; font-weight: 600; }
+  td:nth-of-type(3)::before { content: "Harga: "; font-weight: 600; }
+  td:nth-of-type(4)::before { content: "Jumlah: "; font-weight: 600; }
+  td:nth-of-type(5)::before { content: "Total: "; font-weight: 600; }
+  td:nth-of-type(6)::before { content: "Aksi: "; font-weight: 600; }
+  }
+
+  .cart-summary {
+    font-size: 1

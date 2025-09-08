@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Byhandmade.Official</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+  <header>
+  <!-- Tombol Hamburger di kiri -->
+  <div class="menu-toggle" onclick="toggleMenu()">
+    <i class="fa fa-bars"></i>
+  </div>
+
+  <!-- Logo -->
+  <div class="logo">Byhandmade</div>
+
+  <!-- Navigasi -->
+  <nav id="nav-menu">
+    <ul>
+      <li><a href="#home">Beranda</a></li>
+      <li><a href="#produk">Produk</a></li>
+      <li><a href="#about">Tentang Kami</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- Cart -->
+  <div class="cart-icon">
+    <a href="cart.html" title="Lihat Keranjang">
+      <i class="fa fa-shopping-cart"></i>
+      <span id="cart-count" class="cart-badge">0</span>
+    </a>
+  </div>
+</header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <span>Selamat Datang di Byhandmade</span>
+      <h1>Kumpulan seni <br> Kerajinan Tangan</h1>
+      <p>Dibuat dengan Tangan, Dibalut dengan Hati</p>
+      <button onclick="document.getElementById('produk').scrollIntoView({behavior:'smooth'})">Belanja Sekarang →</button>
+    </div>
+    <img src="img/Foto 1.jpg" alt="Benang Rajut" />
+  </section>
+
+  <!-- Produk -->
+  <section class="products" id="produk">
+    <h1 id="produk">Produk Kami</h1>
+    <div class="produk-container">
+      <div class="produk" onclick="openModal('Boneka Bunny/Kelinci Rajut',185000,'Bahan benang: Towel yarn nyaman di peluk. Tinggi Boneka 25cm, costum warna (body dan bunga).Waktu Pengerjaan 5-7 hari Setelah Check Out.','https://i.pinimg.com/736x/43/ca/33/43ca33a644495cbd1aff8597a15bac0d.jpg')">
+        <img src="img/produk 1.jpg" alt="Produk 1">
+        <h3>Amigurumi Crochet</h3>
+        <div class="harga">Rp 185.000</div>
+      </div>
+
+      <div class="produk" onclick="openModal('Buket Rajut',165000,'Bahan Benang: Chenille Yarn. Ukuran 25cm. costum Warna buket dan Warna Bunga. Waktu Pengerjaan 5-7 hari Setelah Check Out','https://i.pinimg.com/736x/e7/17/21/e71721e530dda2b6dd64f651f4f07007.jpg')">
+        <img src="img/produk 2.jpg" alt="Produk 2">
+        <h3>Bouquet Crochet</h3>
+        <div class="harga">Rp 165.000</div>
+      </div>
+
+      <div class="produk" onclick="openModal('Rompi Rajut model Granny square lucu',590000,'Bahan Benang: Milk Cotton 4 ply, Ukuran All Size (Bisa Costum), Bisa costum Pattern Vest, Waktu Pengerjaan 14-30 hari Setelah Check Out ','https://i.pinimg.com/1200x/f2/71/6b/f2716b85a9e58a7549ac245e4c4b36db.jpg')">
+        <img src="img/produk 3.jpg" alt="Produk 3">
+        <h3>Vest Crochet</h3>
+        <div class="harga">Rp 590.000</div>
+      </div>
+       <div class="produk" onclick="openModal('Selimut, Taplak, Buket rajut',790000,'Bahan Benang: Milk Cotton 4ply, Warna badan dan bunga Bisa costum (maks. 2 macam bunga), Ukuran Diameter 60cm, Waktu Pengerjaan 14-30 hari Setelah Check Out','https://i.pinimg.com/1200x/e1/ee/f3/e1eef353ef47f97d8efd5fc9e4381058.jpg')">
+        <img src="img/produk 4.jpg" alt="Produk 4">
+        <h3>Blanket Crochet</h3>
+        <div class="harga">Rp 790.000</div>
+      </div>
+    </div>
+     <div class="produk-container">
+      <div class="produk" onclick="openModal('Tas Rajut Edisi Laut',215000,'Bahan Benang: Cotton Acrylic, Ukuran 20cm (muat handphone, dompet, pouch kecil), Dengan 2 Pilihan warna (Pink, Biru), Waktu Pengerjaan 7-14 hari Setelah Check Out.','https://i.pinimg.com/1200x/e3/86/e6/e386e69339f3a16707ca2d362b629a94.jpg')">
+        <img src="img/produk 5.jpg" alt="Produk 5">
+        <h3>Bag Crochet</h3>
+        <div class="harga">Rp 215.000</div>
+      </div>
+
+      <div class="produk" onclick="openModal('Dompet koin Rajut serut',75000,'Bahan Benang: Milk Cotton 4 ply, Ukuran 12cm, Bisa digunakan untuk menyimpan koin, make up mini, dll, Bisa Costum warna dan gambar, Waktu pengerjaan 3-7 hari Setelah Check Out.','https://i.pinimg.com/736x/25/c1/1a/25c11ac84471e60b1647089979c99fcd.jpg')">
+        <img src="img/produk 6.jpg" alt="Produk 6">
+        <h3>Wallet Crochet</h3>
+        <div class="harga">Rp 75.000</div>
+      </div>
+
+      <div class="produk" onclick="openModal('Gantungan Kunci/Tas mini Bentuk Snoppy',55000,'Bahan Benang: Milk Cotton 3 ply, Ukuran Boneka 5cm, cocok untuk gantungan kunci/tas, costum manik dan bentuk, Waktu pengerjaan 3-7 hari Setelah Check Out.','https://i.pinimg.com/736x/8f/28/dd/8f28dd9d372f1aba91e984650e0f1ae5.jpg')">
+        <img src="img/produk 7.jpg" alt="Produk 7">
+        <h3>Keychain Crochet</h3>
+        <div class="harga">Rp 55.000</div>
+      </div>
+       <div class="produk" onclick="openModal('Cardigan summer Rajut ',890000,'Bahan Benang: Combed Yarn, Cardigan rajut wanita hexagonal, Costum Ukuran dan Warna, Waktu pengerjaan 15-30 hari Setelah Check Out.','https://i.pinimg.com/736x/5c/fc/6a/5cfc6a2449c7eaeef2ce2eff40c998a4.jpg')">
+        <img src="img/produk 8.jpg" alt="Produk 8">
+        <h3>Cardigan Crochet</h3>
+        <div class="harga">Rp 890.000</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Produk -->
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <div class="modal-body">
+        <div class="modal-left">
+          <img id="modalImage" src="" alt="Produk">
+        </div>
+        <div class="modal-right">
+          <h3 id="modalTitle"></h3>
+          <p id="modalDesc"></p>
+          <div class="harga" id="modalPrice"></div>
+          <div class="modal-actions">
+            <button class="btn-beli" id="modalAddCart">
+              <i class="fa fa-cart-plus"></i> Tambah ke Keranjang
+            </button>
+            <a id="modalBuyNow">
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tentang -->
+ <h1 id="about">Tentang Kami</h1>
+    <section class="about-container">
+    <p><strong>Byhandmade</strong> adalah brand lokal yang bergerak di bidang kerajinan rajut (handmade crochet) yang berfokus pada pembuatan produk kreatif, unik, dan bernilai seni tinggi. Didirikan dengan semangat untuk mengangkat kembali nilai dari produk buatan tangan, byhandmade menghadirkan karya yang tidak hanya fungsional tetapi juga memiliki sentuhan personal dalam setiap jahitannya.</p>
+    <br>
+    <p>Setiap produk dibuat secara manual (tanpa mesin), dikerjakan dengan penuh ketelitian dan kesabaran oleh perajut lokal berbakat. Kami percaya bahwa setiap hasil karya handmade memiliki cerita, jiwa, dan karakter yang tidak bisa digantikan oleh produk massal.</p>
+    <br>
+    <p><strong>Nilai Tambah Produk:</strong></p>
+    <ul>
+      <li>100% handmade dengan teknik rajut tradisional</li>
+      <li>Desain eksklusif dan tidak pasaran</li>
+      <li>Custom order (warna, bentuk, ukuran)</li>
+      <li>Ramah lingkungan (zero waste dan reusable)</li>
+      <li>Cocok sebagai hadiah, suvenir, atau koleksi pribadi</li>
+    </ul>
+     <br>
+    <p><strong>Sistem PO 3-30 Hari</strong></p>
+    <p><strong>Bisa Order Custom (bentuk, warna, dan ukuran) </Strong></p>
+    <br>
+    <p><i class="fas fa-map-marker-alt"></i> Nagreg, Bandung</p>
+  </section>
+
+  <!-- Kontak -->
+  <h1 id="kontak">Kontak Kami</h1>
+  <section class="kontak-container">
+    <h1 id="produk">Costum Order</h1>
+    <form class="form-kontak" action="https://formspree.io/f/moqppxyz" method="POST">
+      <input type="text" name="nama" placeholder="Nama Anda" required />
+      <input type="email" name="email" placeholder="Email Anda" required />
+      <textarea name="pesan" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+      <button type="submit">Kirim Pesan</button>
+    </form>
+  </section>
+
+ <!-- ***** Footer Start ***** -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-xs-12">
+                    <div class="right-text-content">
+                            <ul class="social-icons">
+                                <li><a href="https://instagram.com/diniafdh/"><i class="fab fa-instagram"></i></a></li>
+                                <li><a href="https://wa.me/62831168713535"><i class="fab fa-whatsapp"></i></a></li>
+                                <li><a href="mailto:dddiiny@gmail.com"><i class="fas fa-envelope"></i></a></li>
+                            </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="logo">
+                        <a href="index.html"><img src="assets/images/logobar.png" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-xs-12">
+                    <div class="left-text-content">
+                        <p>&copy; 2025 Byhandmade. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+  <!-- Script -->
+  <script>
+    // Update cart badge
+    function updateCartCount() {
+      let cart = JSON.parse(localStorage.getItem('cart')) || [];
+      let total = cart.reduce((sum, i) => sum + i.quantity, 0);
+      const badge = document.getElementById('cart-count');
+      badge.textContent = total;
+      badge.classList.add('animate');
+      setTimeout(()=>badge.classList.remove('animate'),400);
+    }
+
+    // Tambah ke keranjang
+    function addToCart(name, price, image) {
+      let cart = JSON.parse(localStorage.getItem('cart')) || [];
+      const existing = cart.find(i => i.name === name);
+      if (existing) existing.quantity++;
+      else cart.push({name, price, image, quantity:1});
+      localStorage.setItem('cart', JSON.stringify(cart));
+      updateCartCount();
+      alert(`${name} ditambahkan ke keranjang`);
+    }
+
+    // Modal produk
+    function openModal(name, price, desc, image) {
+      document.getElementById('modalTitle').textContent = name;
+      document.getElementById('modalDesc').textContent = desc;
+      document.getElementById('modalPrice').textContent = "Rp " + price.toLocaleString();
+      document.getElementById('modalImage').src = image;
+
+      const addBtn = document.getElementById('modalAddCart');
+      addBtn.onclick = () => addToCart(name, price, image);
+
+      const buyNow = document.getElementById('modalBuyNow');
+      let pesan = `Halo, saya ingin membeli *${name}* seharga Rp ${price.toLocaleString()}`;
+      buyNow.href = `https://wa.me/62831168713535?text=${encodeURIComponent(pesan)}`;
+
+      document.getElementById('productModal').style.display = 'flex';
+    }
+
+    document.querySelector('.close-btn').onclick = () => {
+      document.getElementById('productModal').style.display = 'none';
+    }
+    window.onclick = (e) => {
+      if (e.target.id === 'productModal') {
+        document.getElementById('productModal').style.display = 'none';
+      }
+    }
+
+    window.onload = updateCartCount;
+
+    function toggleMenu() {
+    document.getElementById("nav-menu").classList.toggle("active");
+  }
+
+  let item = {
+  name: "Boneka Bunny/Kelinci Rajut",
+  price: 185000,
+  quantity: 1,
+  image: "https://i.pinimg.com/736x/43/ca/33/43ca33a644495cbd1aff8597a15bac0d.jpg"
+};
+
+  </script>
+</body>
+</html>
